@@ -1,0 +1,18 @@
+# Build directories
+build/
+build-*/
+
+# Build artifacts
+*.elf
+*.uf2
+*.bin
+*.hex
+*.dis
+*.map
+*.o
+*.a
+
+# Temporary files
+*.swp
+*~
+.vscode
